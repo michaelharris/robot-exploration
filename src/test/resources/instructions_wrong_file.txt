@@ -1,0 +1,9 @@
+%TESTS  2,testGridTooLarge(mh.project.robots.InstructionParserTests)
+
+%TESTE  2,testGridTooLarge(mh.project.robots.InstructionParserTests)
+%TESTS  3,testTooManyInstructions(mh.project.robots.InstructionParserTests)
+
+%TESTE  3,testTooManyInstructions(mh.project.robots.InstructionParserTests)
+%TESTS  4,test(mh.project.robots.InstructionParserTests)
+
+%TESTE  4,test(mh.project.robots.InstructionParserTests)
